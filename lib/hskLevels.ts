@@ -1,5 +1,6 @@
 export interface VocabularyItem {
   chinese: string;
+  // Spaced for beginner syllable clarity & tone marking visibility
   pinyin: string;
   kazakh: string;
   partOfSpeech?: string;
@@ -10,6 +11,7 @@ export interface VocabularyItem {
 
 export interface SentenceItem {
   chinese: string;
+  // Spaced for beginner syllable clarity & tone marking visibility
   pinyin: string;
   kazakh: string;
   usageNoteKazakh: string;
@@ -20,6 +22,7 @@ export interface GrammarPoint {
   explanationKazakh: string;
   examples: {
     chinese: string;
+    // Spaced for beginner syllable clarity & tone marking visibility
     pinyin: string;
     kazakh: string;
   }[];
