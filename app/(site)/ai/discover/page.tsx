@@ -1,10 +1,11 @@
+export const runtime = 'edge';
 import { getAllAI } from '@/lib/content-edge';
 import { getDictionary } from '@/lib/i18n/server';
 import Link from 'next/link';
 import DiscoverClient from './DiscoverClient';
 
 // Ensure we run on Node.js (content-edge may rely on Node APIs) and avoid static caching
-export const runtime = 'nodejs';
+// export const runtime = 'nodejs';
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 

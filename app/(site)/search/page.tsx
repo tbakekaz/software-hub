@@ -1,3 +1,4 @@
+export const runtime = 'edge';
 import { getAllSoftware, getAllTutorials, getAllAI } from '@/lib/content-edge';
 import { getDictionary } from '@/lib/i18n/server';
 import SearchClient from './SearchClient';

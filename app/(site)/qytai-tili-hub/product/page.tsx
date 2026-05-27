@@ -2,6 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
+export const runtime = 'edge';
+
 export const metadata = {
   title: 'PDF + MP3 Жинағы | Qytai Tili Hub',
   description: 'Қытай тіліне арналған 50 негізгі сөйлем үлгісі. Офлайн оқуға арналған PDF және дұрыс айтылуын үйрететін MP3 аудио жинағы.',

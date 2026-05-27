@@ -2,6 +2,8 @@ import React from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 
+export const runtime = 'edge';
+
 export const metadata = {
   title: 'Qytai Tili Hub | Қытай тілін нөлден бастап үйреніңіз',
   description: 'Қытай тілін үйренуге арналған ең пайдалы 50 сөйлем, аудио және PDF материалдары.',

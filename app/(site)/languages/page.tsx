@@ -1,3 +1,4 @@
+export const runtime = 'edge';
 import { getAllLanguageResources } from '@/lib/content-edge';
 import { getDictionary } from '@/lib/i18n/server';
 import { LanguagesPageClient } from './LanguagesPageClient';

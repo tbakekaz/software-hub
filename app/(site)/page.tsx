@@ -1,3 +1,4 @@
+export const runtime = 'edge';
 import { Hero } from '@/components/Hero';
 import { ExchangeRates } from '@/components/ExchangeRates';
 import { ToolsSection } from '@/components/ToolsSection';

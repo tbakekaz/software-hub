@@ -1,3 +1,4 @@
+export const runtime = 'edge';
 import { getDictionary } from '@/lib/i18n/server';
 import { TypingPracticeClient } from './TypingPracticeClient';
 import type { Metadata } from 'next';

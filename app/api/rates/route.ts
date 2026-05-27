@@ -2,7 +2,7 @@ import { fetchKZTRates } from '@/lib/rates';
 import { NextResponse } from 'next/server';
 
 // 移除 edge runtime 以确保 fetch 正常工作
-// export const runtime = 'edge';
+export const runtime = 'edge';
 export const revalidate = 3600; // 1 hour
 
 export async function GET() {

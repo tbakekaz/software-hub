@@ -1,3 +1,4 @@
+// export const runtime = 'edge';
 import { getLanguageResourceBySlug } from '@/lib/content-edge';
 import { notFound } from 'next/navigation';
 import { getDictionary } from '@/lib/i18n/server';
