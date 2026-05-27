@@ -20,13 +20,13 @@ export default function HskLandingPage() {
         {/* Hero Section */}
         <div className="text-center max-w-3xl mx-auto mb-20 pt-8">
           <div className="inline-block px-4 py-1.5 rounded-full bg-primary/10 text-primary font-medium text-sm mb-6 border border-primary/20">
-            Жүйелі оқу бағдарламасы
+            HSK-қа негізделген оқу бағдарламасы
           </div>
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight mb-6">
-            HSK деңгейлері бойынша <span className="text-primary">қытай тілі</span>
+            HSK стандарттары бойынша <span className="text-primary">қытай тілі</span>
           </h1>
           <p className="text-xl text-foreground/80 mb-10 leading-relaxed">
-            Күнделікті сөйлемдерден гөрі тереңірек оқығыңыз келе ме? HSK (Hanyu Shuiping Kaoshi) — қытай тілін шет тілі ретінде меңгерудің ресми халықаралық стандарты.
+            Күнделікті сөйлемдерден гөрі тереңірек оқығыңыз келе ме? Бұл бөлімде HSK (Hanyu Shuiping Kaoshi) халықаралық стандартына негізделген үлгі оқу материалдары жинақталған.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/hsk/1">
@@ -50,7 +50,7 @@ export default function HskLandingPage() {
               HSK (汉语水平考试) – Қытай үкіметі бекіткен ресми тіл білу деңгейін анықтайтын емтихан. Ол Қытайда оқуға түсуге, жұмысқа орналасуға және грант ұтып алуға қажетті негізгі құжат болып табылады.
             </p>
             <p className="text-lg text-foreground/70">
-              Біздің платформада сіз HSK жүйесінің негізінде жасалған <strong>қазақтілді оқу материалдарын</strong> табасыз. Бұл – қарапайым сөздіктерден бөлек, нақты грамматикалық құрылымдарға негізделген толыққанды оқу жолы.
+              Біздің платформада сіз HSK жүйесінің негізінде жасалған <strong>қазақтілді үлгі оқу материалдарын</strong> табасыз. Бұл – қарапайым сөздіктерден бөлек, нақты грамматикалық құрылымдарға негізделген құрылымдалған оқу жолы.
             </p>
           </div>
           <div>
@@ -135,7 +135,7 @@ export default function HskLandingPage() {
         </div>
 
         <div className="mt-16 text-center text-sm text-foreground/50">
-          * Ескерту: Бұл парақшаларда ұсынылған материалдар HSK оқу үлгісіне негізделген оқу контенті болып табылады.
+          * Ескерту: Бұл парақшаларда ұсынылған материалдар HSK стандарттарына негізделіп жасалған үлгі оқу контенті болып табылады. Ресми Hanban/CLEC басылымы емес.
         </div>
       </div>
     </div>

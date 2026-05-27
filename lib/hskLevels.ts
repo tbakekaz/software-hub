@@ -69,63 +69,63 @@ export const hskLevels: HskLevel[] = [
       { chinese: '好', pinyin: 'hǎo', kazakh: 'жақсы', partOfSpeech: 'сын есім' },
       { chinese: '大', pinyin: 'dà', kazakh: 'үлкен', partOfSpeech: 'сын есім' },
       { chinese: '小', pinyin: 'xiǎo', kazakh: 'кішкентай', partOfSpeech: 'сын есім' },
-      { chinese: '中国', pinyin: 'Zhōngguó', kazakh: 'Қытай', partOfSpeech: 'зат есім' },
-      { chinese: '汉语', pinyin: 'Hànyǔ', kazakh: 'қытай тілі', partOfSpeech: 'зат есім' },
-      { chinese: '今天', pinyin: 'jīntiān', kazakh: 'бүгін', partOfSpeech: 'зат есім' },
-      { chinese: '明天', pinyin: 'míngtiān', kazakh: 'ертең', partOfSpeech: 'зат есім' },
-      { chinese: '朋友', pinyin: 'péngyou', kazakh: 'дос', partOfSpeech: 'зат есім' }
+      { chinese: '中国', pinyin: 'zhōng guó', kazakh: 'Қытай', partOfSpeech: 'зат есім' },
+      { chinese: '汉语', pinyin: 'hàn yǔ', kazakh: 'қытай тілі', partOfSpeech: 'зат есім' },
+      { chinese: '今天', pinyin: 'jīn tiān', kazakh: 'бүгін', partOfSpeech: 'зат есім' },
+      { chinese: '明天', pinyin: 'míng tiān', kazakh: 'ертең', partOfSpeech: 'зат есім' },
+      { chinese: '朋友', pinyin: 'péng you', kazakh: 'дос', partOfSpeech: 'зат есім' }
     ],
     sentences: [
-      { chinese: '你好', pinyin: 'Nǐ hǎo', kazakh: 'Сәлеметсіз бе', usageNoteKazakh: 'Қарапайым сәлемдесу.' },
-      { chinese: '谢谢', pinyin: 'Xièxie', kazakh: 'Рақмет', usageNoteKazakh: 'Алғыс айту.' },
-      { chinese: '对不起', pinyin: 'Duìbuqǐ', kazakh: 'Кешіріңіз', usageNoteKazakh: 'Кешірім сұрау.' },
-      { chinese: '没关系', pinyin: 'Méi guānxi', kazakh: 'Ештеңе етпейді', usageNoteKazakh: '«Кешіріңізге» жауап.' },
-      { chinese: '再见', pinyin: 'Zàijiàn', kazakh: 'Сау болыңыз', usageNoteKazakh: 'Қоштасу.' },
-      { chinese: '我叫...', pinyin: 'Wǒ jiào...', kazakh: 'Менің атым...', usageNoteKazakh: 'Өзін таныстыру.' },
-      { chinese: '我是学生。', pinyin: 'Wǒ shì xuésheng.', kazakh: 'Мен студентпін.', usageNoteKazakh: 'Кім екенін айту.' },
-      { chinese: '他不是老师。', pinyin: 'Tā bú shì lǎoshī.', kazakh: 'Ол мұғалім емес.', usageNoteKazakh: 'Болымсыз сөйлем.' },
-      { chinese: '你吃什么？', pinyin: 'Nǐ chī shénme?', kazakh: 'Сен не жейсің?', usageNoteKazakh: 'Сұрақ қою.' },
-      { chinese: '我有一个苹果。', pinyin: 'Wǒ yǒu yí ge píngguǒ.', kazakh: 'Менде бір алма бар.', usageNoteKazakh: 'Заттың бар екенін айту.' }
+      { chinese: '你好', pinyin: 'nǐ hǎo', kazakh: 'Сәлеметсіз бе', usageNoteKazakh: 'Қарапайым сәлемдесу.' },
+      { chinese: '谢谢', pinyin: 'xiè xie', kazakh: 'Рақмет', usageNoteKazakh: 'Алғыс айту.' },
+      { chinese: '对不起', pinyin: 'duì bu qǐ', kazakh: 'Кешіріңіз', usageNoteKazakh: 'Кешірім сұрау.' },
+      { chinese: '没关系', pinyin: 'méi guān xi', kazakh: 'Ештеңе етпейді', usageNoteKazakh: '«Кешіріңізге» жауап.' },
+      { chinese: '再见', pinyin: 'zài jiàn', kazakh: 'Сау болыңыз', usageNoteKazakh: 'Қоштасу.' },
+      { chinese: '我叫...', pinyin: 'wǒ jiào...', kazakh: 'Менің атым...', usageNoteKazakh: 'Өзін таныстыру.' },
+      { chinese: '我是学生。', pinyin: 'wǒ shì xué sheng.', kazakh: 'Мен студентпін.', usageNoteKazakh: 'Кім екенін айту.' },
+      { chinese: '他不是老师。', pinyin: 'tā bú shì lǎo shī.', kazakh: 'Ол мұғалім емес.', usageNoteKazakh: 'Болымсыз сөйлем.' },
+      { chinese: '你吃什么？', pinyin: 'nǐ chī shén me?', kazakh: 'Сен не жейсің?', usageNoteKazakh: 'Сұрақ қою.' },
+      { chinese: '我有一个苹果。', pinyin: 'wǒ yǒu yí ge píng guǒ.', kazakh: 'Менде бір алма бар.', usageNoteKazakh: 'Заттың бар екенін айту.' }
     ],
     grammarPoints: [
       {
         title: '是 (shì) етістігін қолдану',
         explanationKazakh: 'Ағылшын тіліндегі "to be" сияқты, заттың немесе адамның кім/не екенін білдіру үшін қолданылады.',
         examples: [
-          { chinese: '我是哈萨克人。', pinyin: 'Wǒ shì Hāsàkè rén.', kazakh: 'Мен қазақпын.' },
-          { chinese: '他是我朋友。', pinyin: 'Tā shì wǒ péngyou.', kazakh: 'Ол менің досым.' }
+          { chinese: '我是哈萨克人。', pinyin: 'wǒ shì hā sà kè rén.', kazakh: 'Мен қазақпын.' },
+          { chinese: '他是我朋友。', pinyin: 'tā shì wǒ péng you.', kazakh: 'Ол менің досым.' }
         ]
       },
       {
         title: '不 (bù) арқылы болымсыздық жасау',
         explanationKazakh: 'Етістіктің немесе сын есімнің алдына келіп, оны болымсыз етеді.',
         examples: [
-          { chinese: '我不去。', pinyin: 'Wǒ bú qù.', kazakh: 'Мен бармаймын.' },
-          { chinese: '这不是我的。', pinyin: 'Zhè bú shì wǒ de.', kazakh: 'Бұл менікі емес.' }
+          { chinese: '我不去。', pinyin: 'wǒ bú qù.', kazakh: 'Мен бармаймын.' },
+          { chinese: '这不是我的。', pinyin: 'zhè bú shì wǒ de.', kazakh: 'Бұл менікі емес.' }
         ]
       },
       {
         title: '吗 (ma) сұраулық шылауы',
         explanationKazakh: 'Сөйлемнің соңына жалғанып, жалпы сұрақ жасайды (Иә/Жоқ деп жауап берілетін).',
         examples: [
-          { chinese: '你好吗？', pinyin: 'Nǐ hǎo ma?', kazakh: 'Қалың қалай?' },
-          { chinese: '你是学生吗？', pinyin: 'Nǐ shì xuésheng ma?', kazakh: 'Сен студентсің бе?' }
+          { chinese: '你好吗？', pinyin: 'nǐ hǎo ma?', kazakh: 'Қалың қалай?' },
+          { chinese: '你是学生吗？', pinyin: 'nǐ shì xué sheng ma?', kazakh: 'Сен студентсің бе?' }
         ]
       },
       {
         title: '的 (de) тәуелділік шылауы',
         explanationKazakh: 'Қазақ тіліндегі ілік септігіне (-ның/-нің) сәйкес келеді.',
         examples: [
-          { chinese: '我的书', pinyin: 'Wǒ de shū', kazakh: 'Менің кітабым' },
-          { chinese: '他的名字', pinyin: 'Tā de míngzi', kazakh: 'Оның аты' }
+          { chinese: '我的书', pinyin: 'wǒ de shū', kazakh: 'Менің кітабым' },
+          { chinese: '他的名字', pinyin: 'tā de míng zi', kazakh: 'Оның аты' }
         ]
       },
       {
         title: '什么 (shénme) сұрау есімдігі',
         explanationKazakh: '«Не?» немесе «Қандай?» деген мағынаны білдіреді.',
         examples: [
-          { chinese: '这是什么？', pinyin: 'Zhè shì shénme?', kazakh: 'Бұл не?' },
-          { chinese: '你叫什么名字？', pinyin: 'Nǐ jiào shénme míngzi?', kazakh: 'Сенің атың кім?' }
+          { chinese: '这是什么？', pinyin: 'zhè shì shén me?', kazakh: 'Бұл не?' },
+          { chinese: '你叫什么名字？', pinyin: 'nǐ jiào shén me míng zi?', kazakh: 'Сенің атың кім?' }
         ]
       }
     ],
@@ -171,74 +171,74 @@ export const hskLevels: HskLevel[] = [
     learningGoalKazakh: 'Уақытты сұрау, сауда жасау, жол сұрау, ауа райы туралы сөйлесу.',
     vocabulary: [
       { chinese: '吧', pinyin: 'ba', kazakh: '-шы/-ші (өтініш, ұсыныс)' },
-      { chinese: '因为', pinyin: 'yīnwèi', kazakh: 'өйткені' },
-      { chinese: '所以', pinyin: 'suǒyǐ', kazakh: 'сондықтан' },
-      { chinese: '但是', pinyin: 'dànshì', kazakh: 'бірақ' },
-      { chinese: '觉得', pinyin: 'juéde', kazakh: 'ойлау, сезіну' },
+      { chinese: '因为', pinyin: 'yīn wèi', kazakh: 'өйткені' },
+      { chinese: '所以', pinyin: 'suǒ yǐ', kazakh: 'сондықтан' },
+      { chinese: '但是', pinyin: 'dàn shì', kazakh: 'бірақ' },
+      { chinese: '觉得', pinyin: 'jué de', kazakh: 'ойлау, сезіну' },
       { chinese: '最', pinyin: 'zuì', kazakh: 'ең' },
-      { chinese: '为什么', pinyin: 'wèishénme', kazakh: 'неге, не үшін' },
-      { chinese: '时间', pinyin: 'shíjiān', kazakh: 'уақыт' },
-      { chinese: '问题', pinyin: 'wèntí', kazakh: 'сұрақ, мәселе' },
-      { chinese: '意思', pinyin: 'yìsi', kazakh: 'мағына' },
+      { chinese: '为什么', pinyin: 'wèi shén me', kazakh: 'неге, не үшін' },
+      { chinese: '时间', pinyin: 'shí jiān', kazakh: 'уақыт' },
+      { chinese: '问题', pinyin: 'wèn tí', kazakh: 'сұрақ, мәселе' },
+      { chinese: '意思', pinyin: 'yì si', kazakh: 'мағына' },
       { chinese: '次', pinyin: 'cì', kazakh: 'рет (мәрте)' },
-      { chinese: '非常', pinyin: 'fēicháng', kazakh: 'өте' },
-      { chinese: '一起', pinyin: 'yìqǐ', kazakh: 'бірге' },
-      { chinese: '可以', pinyin: 'kěyǐ', kazakh: 'болады, рұқсат' },
-      { chinese: '事情', pinyin: 'shìqing', kazakh: 'іс, оқиға' },
+      { chinese: '非常', pinyin: 'fēi cháng', kazakh: 'өте' },
+      { chinese: '一起', pinyin: 'yì qǐ', kazakh: 'бірге' },
+      { chinese: '可以', pinyin: 'kě yǐ', kazakh: 'болады, рұқсат' },
+      { chinese: '事情', pinyin: 'shì qing', kazakh: 'іс, оқиға' },
       { chinese: '找', pinyin: 'zhǎo', kazakh: 'іздеу' },
       { chinese: '进', pinyin: 'jìn', kazakh: 'кіру' },
       { chinese: '快', pinyin: 'kuài', kazakh: 'тез, жылдам' },
       { chinese: '慢', pinyin: 'màn', kazakh: 'ақырын, баяу' },
-      { chinese: '高兴', pinyin: 'gāoxìng', kazakh: 'қуанышты' }
+      { chinese: '高兴', pinyin: 'gāo xìng', kazakh: 'қуанышты' }
     ],
     sentences: [
-      { chinese: '现在几点？', pinyin: 'Xiànzài jǐ diǎn?', kazakh: 'Қазір сағат неше?', usageNoteKazakh: 'Уақытты сұрау.' },
-      { chinese: '今天天气很好。', pinyin: 'Jīntiān tiānqì hěn hǎo.', kazakh: 'Бүгін ауа райы жақсы.', usageNoteKazakh: 'Ауа райын сипаттау.' },
-      { chinese: '太贵了，便宜一点儿吧。', pinyin: 'Tài guì le, piányi yìdiǎnr ba.', kazakh: 'Тым қымбат, сәл арзандатыңызшы.', usageNoteKazakh: 'Саудаласу.' },
-      { chinese: '你觉得怎么样？', pinyin: 'Nǐ juéde zěnmeyàng?', kazakh: 'Қалай ойлайсың?', usageNoteKazakh: 'Пікір сұрау.' },
-      { chinese: '我非常喜欢看书。', pinyin: 'Wǒ fēicháng xǐhuan kàn shū.', kazakh: 'Мен кітап оқығанды өте жақсы көремін.', usageNoteKazakh: 'Хобби туралы.' },
-      { chinese: '因为下雨，所以我们没去。', pinyin: 'Yīnwèi xià yǔ, suǒyǐ wǒmen méi qù.', kazakh: 'Жаңбыр жауғандықтан, біз бармадық.', usageNoteKazakh: 'Себеп-салдар.' },
-      { chinese: '请进，请坐。', pinyin: 'Qǐng jìn, qǐng zuò.', kazakh: 'Кіріңіз, отырыңыз.', usageNoteKazakh: 'Қонақ күту.' },
-      { chinese: '这个问题很难。', pinyin: 'Zhège wèntí hěn nán.', kazakh: 'Бұл сұрақ өте қиын.', usageNoteKazakh: 'Қиындықты бағалау.' },
-      { chinese: '我们可以一起去吗？', pinyin: 'Wǒmen kěyǐ yìqǐ qù ma?', kazakh: 'Біз бірге бара аламыз ба?', usageNoteKazakh: 'Рұқсат сұрау.' },
-      { chinese: '你在找什么？', pinyin: 'Nǐ zài zhǎo shénme?', kazakh: 'Сен не іздеп жатырсың?', usageNoteKazakh: 'Әрекетті сұрау.' }
+      { chinese: '现在几点？', pinyin: 'xiàn zài jǐ diǎn?', kazakh: 'Қазір сағат неше?', usageNoteKazakh: 'Уақытты сұрау.' },
+      { chinese: '今天天气很好。', pinyin: 'jīn tiān tiān qì hěn hǎo.', kazakh: 'Бүгін ауа райы жақсы.', usageNoteKazakh: 'Ауа райын сипаттау.' },
+      { chinese: '太贵了，便宜一点儿吧。', pinyin: 'tài guì le, pián yi yì diǎnr ba.', kazakh: 'Тым қымбат, сәл арзандатыңызшы.', usageNoteKazakh: 'Саудаласу.' },
+      { chinese: '你觉得怎么样？', pinyin: 'nǐ jué de zěn me yàng?', kazakh: 'Қалай ойлайсың?', usageNoteKazakh: 'Пікір сұрау.' },
+      { chinese: '我非常喜欢看书。', pinyin: 'wǒ fēi cháng xǐ huan kàn shū.', kazakh: 'Мен кітап оқығанды өте жақсы көремін.', usageNoteKazakh: 'Хобби туралы.' },
+      { chinese: '因为下雨，所以我们没去。', pinyin: 'yīn wèi xià yǔ, suǒ yǐ wǒ men méi qù.', kazakh: 'Жаңбыр жауғандықтан, біз бармадық.', usageNoteKazakh: 'Себеп-салдар.' },
+      { chinese: '请进，请坐。', pinyin: 'qǐng jìn, qǐng zuò.', kazakh: 'Кіріңіз, отырыңыз.', usageNoteKazakh: 'Қонақ күту.' },
+      { chinese: '这个问题很难。', pinyin: 'zhè ge wèn tí hěn nán.', kazakh: 'Бұл сұрақ өте қиын.', usageNoteKazakh: 'Қиындықты бағалау.' },
+      { chinese: '我们可以一起去吗？', pinyin: 'wǒ men kě yǐ yì qǐ qù ma?', kazakh: 'Біз бірге бара аламыз ба?', usageNoteKazakh: 'Рұқсат сұрау.' },
+      { chinese: '你在找什么？', pinyin: 'nǐ zài zhǎo shén me?', kazakh: 'Сен не іздеп жатырсың?', usageNoteKazakh: 'Әрекетті сұрау.' }
     ],
     grammarPoints: [
       {
         title: '因为... 所以... (yīnwèi... suǒyǐ...)',
         explanationKazakh: '«... болғандықтан, сондықтан...» деген себеп-салдарды білдіретін шылау.',
         examples: [
-          { chinese: '因为我不舒服，所以我没去上学。', pinyin: 'Yīnwèi wǒ bù shūfu, suǒyǐ wǒ méi qù shàngxué.', kazakh: 'Мен өзімді жайсыз сезінгендіктен, сабаққа бармадым.' }
+          { chinese: '因为我不舒服，所以我没去上学。', pinyin: 'yīn wèi wǒ bù shū fu, suǒ yǐ wǒ méi qù shàng xué.', kazakh: 'Мен өзімді жайсыз сезінгендіктен, сабаққа бармадым.' }
         ]
       },
       {
         title: '比 (bǐ) арқылы салыстыру',
         explanationKazakh: 'Екі затты немесе адамды салыстырғанда қолданылады. A + 比 + B + Сын есім.',
         examples: [
-          { chinese: '他比我高。', pinyin: 'Tā bǐ wǒ gāo.', kazakh: 'Ол менен ұзын.' },
-          { chinese: '今天比昨天冷。', pinyin: 'Jīntiān bǐ zuótiān lěng.', kazakh: 'Бүгін кешегіден суық.' }
+          { chinese: '他比我高。', pinyin: 'tā bǐ wǒ gāo.', kazakh: 'Ол менен ұзын.' },
+          { chinese: '今天比昨天冷。', pinyin: 'jīn tiān bǐ zuó tiān lěng.', kazakh: 'Бүгін кешегіден суық.' }
         ]
       },
       {
         title: '着 (zhe) күй-жайды білдіру',
         explanationKazakh: 'Етістікке жалғанып, әрекеттің немесе жағдайдың жалғасып жатқанын көрсетеді (ағылшын тіліндегі -ing сияқты).',
         examples: [
-          { chinese: '门开着。', pinyin: 'Mén kāi zhe.', kazakh: 'Есік ашық тұр.' },
-          { chinese: '他笑着说。', pinyin: 'Tā xiào zhe shuō.', kazakh: 'Ол күліп айтты.' }
+          { chinese: '门开着。', pinyin: 'mén kāi zhe.', kazakh: 'Есік ашық тұр.' },
+          { chinese: '他笑着说。', pinyin: 'tā xiào zhe shuō.', kazakh: 'Ол күліп айтты.' }
         ]
       },
       {
         title: '得 (de) үстеулік байлауышы',
         explanationKazakh: 'Етістік пен оны сипаттайтын сын есімнің ортасына қойылады.',
         examples: [
-          { chinese: '他跑得很快。', pinyin: 'Tā pǎo de hěn kuài.', kazakh: 'Ол өте тез жүгіреді.' }
+          { chinese: '他跑得很快。', pinyin: 'tā pǎo de hěn kuài.', kazakh: 'Ол өте тез жүгіреді.' }
         ]
       },
       {
         title: '过 (guo) өткен шақ',
         explanationKazakh: 'Етістіктен кейін келіп, бұрын болған тәжірибені білдіреді («-п көрдім»).',
         examples: [
-          { chinese: '我去过中国。', pinyin: 'Wǒ qù guo Zhōngguó.', kazakh: 'Мен Қытайда болып көрдім.' }
+          { chinese: '我去过中国。', pinyin: 'wǒ qù guo zhōng guó.', kazakh: 'Мен Қытайда болып көрдім.' }
         ]
       }
     ],
@@ -283,74 +283,74 @@ export const hskLevels: HskLevel[] = [
     descriptionKazakh: 'Өмір, оқу және жұмыс барысындағы негізгі байланыс. 600 сөз білу қажет. Осы деңгейден бастап сөйлемдер күрделене түседі.',
     learningGoalKazakh: 'Қытайда саяхаттау кезіндегі мәселелерді шешу, күнделікті тақырыптарда еркін пікір алмасу.',
     vocabulary: [
-      { chinese: '其实', pinyin: 'qíshí', kazakh: 'шын мәнінде' },
-      { chinese: '其他', pinyin: 'qítā', kazakh: 'басқа' },
-      { chinese: '发现', pinyin: 'fāxiàn', kazakh: 'байқау, табу' },
-      { chinese: '必须', pinyin: 'bìxū', kazakh: 'міндетті түрде, тиіс' },
-      { chinese: '当然', pinyin: 'dāngrán', kazakh: 'әрине' },
-      { chinese: '关于', pinyin: 'guānyú', kazakh: 'туралы' },
-      { chinese: '过去', pinyin: 'guòqù', kazakh: 'өткен (уақыт)' },
-      { chinese: '害怕', pinyin: 'hàipà', kazakh: 'қорқу' },
-      { chinese: '简单', pinyin: 'jiǎndān', kazakh: 'қарапайым' },
-      { chinese: '明白', pinyin: 'míngbai', kazakh: 'түсіну, анық' },
-      { chinese: '难过', pinyin: 'nánguò', kazakh: 'көңілсіз, мұңды' },
-      { chinese: '努力', pinyin: 'nǔlì', kazakh: 'тырысу, еңбекқор' },
+      { chinese: '其实', pinyin: 'qí shí', kazakh: 'шын мәнінде' },
+      { chinese: '其他', pinyin: 'qí tā', kazakh: 'басқа' },
+      { chinese: '发现', pinyin: 'fā xiàn', kazakh: 'байқау, табу' },
+      { chinese: '必须', pinyin: 'bì xū', kazakh: 'міндетті түрде, тиіс' },
+      { chinese: '当然', pinyin: 'dāng rán', kazakh: 'әрине' },
+      { chinese: '关于', pinyin: 'guān yú', kazakh: 'туралы' },
+      { chinese: '过去', pinyin: 'guò qù', kazakh: 'өткен (уақыт)' },
+      { chinese: '害怕', pinyin: 'hài pà', kazakh: 'қорқу' },
+      { chinese: '简单', pinyin: 'jiǎn dān', kazakh: 'қарапайым' },
+      { chinese: '明白', pinyin: 'míng bai', kazakh: 'түсіну, анық' },
+      { chinese: '难过', pinyin: 'nán guò', kazakh: 'көңілсіз, мұңды' },
+      { chinese: '努力', pinyin: 'nǔ lì', kazakh: 'тырысу, еңбекқор' },
       { chinese: '胖', pinyin: 'pàng', kazakh: 'толық (адам)' },
-      { chinese: '热情', pinyin: 'rèqíng', kazakh: 'ыстық ықыласты' },
-      { chinese: '声音', pinyin: 'shēngyīn', kazakh: 'дауыс, дыбыс' },
-      { chinese: '特别', pinyin: 'tèbié', kazakh: 'ерекше' },
-      { chinese: '突然', pinyin: 'tūrán', kazakh: 'кенеттен' },
-      { chinese: '习惯', pinyin: 'xíguàn', kazakh: 'әдет' },
-      { chinese: '要求', pinyin: 'yāoqiú', kazakh: 'талап' },
-      { chinese: '终于', pinyin: 'zhōngyú', kazakh: 'ақыры, соңында' }
+      { chinese: '热情', pinyin: 'rè qíng', kazakh: 'ыстық ықыласты' },
+      { chinese: '声音', pinyin: 'shēng yīn', kazakh: 'дауыс, дыбыс' },
+      { chinese: '特别', pinyin: 'tè bié', kazakh: 'ерекше' },
+      { chinese: '突然', pinyin: 'tū rán', kazakh: 'кенеттен' },
+      { chinese: '习惯', pinyin: 'xí guàn', kazakh: 'әдет' },
+      { chinese: '要求', pinyin: 'yāo qiú', kazakh: 'талап' },
+      { chinese: '终于', pinyin: 'zhōng yú', kazakh: 'ақыры, соңында' }
     ],
     sentences: [
-      { chinese: '其实我不太明白你的意思。', pinyin: 'Qíshí wǒ bú tài míngbai nǐ de yìsi.', kazakh: 'Шын мәнінде мен сенің ойыңды онша түсінбей тұрмын.', usageNoteKazakh: 'Пікір білдіру.' },
-      { chinese: '除了他，其他人都来了。', pinyin: 'Chúle tā, qítā rén dōu lái le.', kazakh: 'Одан басқасының бәрі келді.', usageNoteKazakh: 'Ерекшелікті көрсету.' },
-      { chinese: '你必须明天完成这个工作。', pinyin: 'Nǐ bìxū míngtiān wánchéng zhège gōngzuò.', kazakh: 'Сен бұл жұмысты ертең міндетті түрде аяқтауың керек.', usageNoteKazakh: 'Талап қою.' },
-      { chinese: '关于这个问题，大家有什么想法？', pinyin: 'Guānyú zhège wèntí, dàjiā yǒu shénme xiǎngfǎ?', kazakh: 'Бұл мәселе туралы кімде қандай ой бар?', usageNoteKazakh: 'Талқылау.' },
-      { chinese: '经过努力，他终于成功了。', pinyin: 'Jīngguò nǔlì, tā zhōngyú chénggōng le.', kazakh: 'Қажырлы еңбектің арқасында ол ақыры жетістікке жетті.', usageNoteKazakh: 'Нәтижені айту.' },
-      { chinese: '我习惯每天早上喝杯咖啡。', pinyin: 'Wǒ xíguàn měitiān zǎoshang hē bēi kāfēi.', kazakh: 'Мен күнде таңертең кофе ішуге дағдыланғанмын.', usageNoteKazakh: 'Әдет туралы.' },
-      { chinese: '这件事情没有那么简单。', pinyin: 'Zhè jiàn shìqing méiyǒu nàme jiǎndān.', kazakh: 'Бұл іс ойлағандай қарапайым емес.', usageNoteKazakh: 'Баға беру.' },
-      { chinese: '不要害怕，我们都在这儿。', pinyin: 'Bú yào hàipà, wǒmen dōu zài zhèr.', kazakh: 'Қорықпа, бәріміз осындамыз.', usageNoteKazakh: 'Жұбату.' },
-      { chinese: '你的声音太小了，我听不见。', pinyin: 'Nǐ de shēngyīn tài xiǎo le, wǒ tīng bú jiàn.', kazakh: 'Дауысың тым ақырын, маған естілмей тұр.', usageNoteKazakh: 'Жағдайды түсіндіру.' },
-      { chinese: '突然下雨了，我们快跑吧。', pinyin: 'Tūrán xià yǔ le, wǒmen kuài pǎo ba.', kazakh: 'Кенеттен жаңбыр жауып кетті, тез жүгірейік.', usageNoteKazakh: 'Оқиға.' }
+      { chinese: '其实我不太明白你的意思。', pinyin: 'qí shí wǒ bú tài míng bai nǐ de yì si.', kazakh: 'Шын мәнінде мен сенің ойыңды онша түсінбей тұрмын.', usageNoteKazakh: 'Пікір білдіру.' },
+      { chinese: '除了他，其他人都来了。', pinyin: 'chú le tā, qí tā rén dōu lái le.', kazakh: 'Одан басқасының бәрі келді.', usageNoteKazakh: 'Ерекшелікті көрсету.' },
+      { chinese: '你必须明天完成这个工作。', pinyin: 'nǐ bì xū míng tiān wán chéng zhè ge gōng zuò.', kazakh: 'Сен бұл жұмысты ертең міндетті түрде аяқтауың керек.', usageNoteKazakh: 'Талап қою.' },
+      { chinese: '关于这个问题，大家有什么想法？', pinyin: 'guān yú zhè ge wèn tí, dà jiā yǒu shén me xiǎng fǎ?', kazakh: 'Бұл мәселе туралы кімде қандай ой бар?', usageNoteKazakh: 'Талқылау.' },
+      { chinese: '经过努力，他终于成功了。', pinyin: 'jīng guò nǔ lì, tā zhōng yú chéng gōng le.', kazakh: 'Қажырлы еңбектің арқасында ол ақыры жетістікке жетті.', usageNoteKazakh: 'Нәтижені айту.' },
+      { chinese: '我习惯每天早上喝杯咖啡。', pinyin: 'wǒ xí guàn měi tiān zǎo shang hē bēi kā fēi.', kazakh: 'Мен күнде таңертең кофе ішуге дағдыланғанмын.', usageNoteKazakh: 'Әдет туралы.' },
+      { chinese: '这件事情没有那么简单。', pinyin: 'zhè jiàn shì qing méi yǒu nà me jiǎn dān.', kazakh: 'Бұл іс ойлағандай қарапайым емес.', usageNoteKazakh: 'Баға беру.' },
+      { chinese: '不要害怕，我们都在这儿。', pinyin: 'bú yào hài pà, wǒ men dōu zài zhèr.', kazakh: 'Қорықпа, бәріміз осындамыз.', usageNoteKazakh: 'Жұбату.' },
+      { chinese: '你的声音太小了，我听不见。', pinyin: 'nǐ de shēng yīn tài xiǎo le, wǒ tīng bú jiàn.', kazakh: 'Дауысың тым ақырын, маған естілмей тұр.', usageNoteKazakh: 'Жағдайды түсіндіру.' },
+      { chinese: '突然下雨了，我们快跑吧。', pinyin: 'tū rán xià yǔ le, wǒ men kuài pǎo ba.', kazakh: 'Кенеттен жаңбыр жауып кетті, тез жүгірейік.', usageNoteKazakh: 'Оқиға.' }
     ],
     grammarPoints: [
       {
         title: '把 (bǎ) конструкциясы',
         explanationKazakh: 'Әрекеттің белгілі бір затқа қалай әсер еткенін немесе оның орнын қалай өзгерткенін көрсету үшін қолданылады. Құрылымы: S + 把 + O + V + қосымша.',
         examples: [
-          { chinese: '请把书放在桌子上。', pinyin: 'Qǐng bǎ shū fàng zài zhuōzi shang.', kazakh: 'Кітапты үстелдің үстіне қойыңызшы.' },
-          { chinese: '他把水喝完了。', pinyin: 'Tā bǎ shuǐ hē wán le.', kazakh: 'Ол суды ішіп тастады.' }
+          { chinese: '请把书放在桌子上。', pinyin: 'qǐng bǎ shū fàng zài zhuō zi shang.', kazakh: 'Кітапты үстелдің үстіне қойыңызшы.' },
+          { chinese: '他把水喝完了。', pinyin: 'tā bǎ shuǐ hē wán le.', kazakh: 'Ол суды ішіп тастады.' }
         ]
       },
       {
         title: '被 (bèi) ырықсыз етіс',
         explanationKazakh: 'Әрекеттің субъектіге жасалғанын білдіреді (Пассивті форма).',
         examples: [
-          { chinese: '我的苹果被他吃了。', pinyin: 'Wǒ de píngguǒ bèi tā chī le.', kazakh: 'Менің алмамды ол жеп қойды.' }
+          { chinese: '我的苹果被他吃了。', pinyin: 'wǒ de píng guǒ bèi tā chī le.', kazakh: 'Менің алмамды ол жеп қойды.' }
         ]
       },
       {
         title: '越来越... (yuè lái yuè...)',
         explanationKazakh: '«Барған сайын...» деген мағынада заттың немесе жағдайдың өзгеру барысын көрсетеді.',
         examples: [
-          { chinese: '天气越来越热。', pinyin: 'Tiānqì yuè lái yuè rè.', kazakh: 'Ауа райы барған сайын ысып барады.' }
+          { chinese: '天气越来越热。', pinyin: 'tiān qì yuè lái yuè rè.', kazakh: 'Ауа райы барған сайын ысып барады.' }
         ]
       },
       {
         title: '不但... 而且... (búdàn... érqiě...)',
         explanationKazakh: '«Тек қана емес... сонымен қатар...» деген мағынадағы жалғаулық.',
         examples: [
-          { chinese: '他不但聪明，而且很努力。', pinyin: 'Tā búdàn cōngming, érqiě hěn nǔlì.', kazakh: 'Ол тек ақылды ғана емес, сонымен қатар өте еңбекқор.' }
+          { chinese: '他不但聪明，而且很努力。', pinyin: 'tā bú dàn cōng ming, ér qiě hěn nǔ lì.', kazakh: 'Ол тек ақылды ғана емес, сонымен қатар өте еңбекқор.' }
         ]
       },
       {
         title: '除了... 以外... (chúle... yǐwài...)',
         explanationKazakh: '«...дан басқа / сонымен қатар» деген мағына.',
         examples: [
-          { chinese: '除了他，我们都去。', pinyin: 'Chúle tā, wǒmen dōu qù.', kazakh: 'Одан басқамыздың бәріміз барамыз.' }
+          { chinese: '除了他，我们都去。', pinyin: 'chú le tā, wǒ men dōu qù.', kazakh: 'Одан басқамыздың бәріміз барамыз.' }
         ]
       }
     ],
@@ -395,66 +395,66 @@ export const hskLevels: HskLevel[] = [
     descriptionKazakh: 'Қытай тілінде еркін сөйлесуге арналған деңгей. Барлығы 1200 сөз білу қажет. Бұл деңгейде сіз қытайлықтармен ана тіліндегідей еркін қарым-қатынас жасай аласыз.',
     learningGoalKazakh: 'Күрделі тақырыптарды талқылау, газет-журналдарды оқу, жұмыс пен оқуда еркін қолдану.',
     vocabulary: [
-      { chinese: '按照', pinyin: 'ànzhào', kazakh: 'сәйкес, бойынша' },
-      { chinese: '保证', pinyin: 'bǎozhèng', kazakh: 'кепілдік беру' },
-      { chinese: '本来', pinyin: 'běnlái', kazakh: 'бастапқыда, негізінде' },
-      { chinese: '比如', pinyin: 'bǐrú', kazakh: 'мысалы' },
-      { chinese: '不管', pinyin: 'bùguǎn', kazakh: 'қарамастан' },
-      { chinese: '差不多', pinyin: 'chàbuduō', kazakh: 'шамамен, бірдей' },
-      { chinese: '成功', pinyin: 'chénggōng', kazakh: 'жетістік' },
-      { chinese: '从来', pinyin: 'cónglái', kazakh: 'ешқашан, әрдайым' },
-      { chinese: '大概', pinyin: 'dàgài', kazakh: 'шамамен, бәлкім' },
-      { chinese: '当时', pinyin: 'dāngshí', kazakh: 'сол кезде' },
-      { chinese: '到处', pinyin: 'dàochù', kazakh: 'барлық жерде' },
-      { chinese: '到底', pinyin: 'dàodǐ', kazakh: 'ақырында, түбінде' },
-      { chinese: '对于', pinyin: 'duìyú', kazakh: 'қатысты' },
-      { chinese: '复杂', pinyin: 'fùzá', kazakh: 'күрделі' },
-      { chinese: '改变', pinyin: 'gǎibiàn', kazakh: 'өзгерту' },
-      { chinese: '刚才', pinyin: 'gāngcái', kazakh: 'жаңа ғана' },
-      { chinese: '共同', pinyin: 'gòngtóng', kazakh: 'ортақ' },
-      { chinese: '互相', pinyin: 'hùxiāng', kazakh: 'өзара' },
-      { chinese: '往往', pinyin: 'wǎngwǎng', kazakh: 'жиі, әдетте' },
-      { chinese: '尤其', pinyin: 'yóuqí', kazakh: 'әсіресе' }
+      { chinese: '按照', pinyin: 'àn zhào', kazakh: 'сәйкес, бойынша' },
+      { chinese: '保证', pinyin: 'bǎo zhèng', kazakh: 'кепілдік беру' },
+      { chinese: '本来', pinyin: 'běn lái', kazakh: 'бастапқыда, негізінде' },
+      { chinese: '比如', pinyin: 'bǐ rú', kazakh: 'мысалы' },
+      { chinese: '不管', pinyin: 'bù guǎn', kazakh: 'қарамастан' },
+      { chinese: '差不多', pinyin: 'chà bu duō', kazakh: 'шамамен, бірдей' },
+      { chinese: '成功', pinyin: 'chéng gōng', kazakh: 'жетістік' },
+      { chinese: '从来', pinyin: 'cóng lái', kazakh: 'ешқашан, әрдайым' },
+      { chinese: '大概', pinyin: 'dà gài', kazakh: 'шамамен, бәлкім' },
+      { chinese: '当时', pinyin: 'dāng shí', kazakh: 'сол кезде' },
+      { chinese: '到处', pinyin: 'dào chù', kazakh: 'барлық жерде' },
+      { chinese: '到底', pinyin: 'dào dǐ', kazakh: 'ақырында, түбінде' },
+      { chinese: '对于', pinyin: 'duì yú', kazakh: 'қатысты' },
+      { chinese: '复杂', pinyin: 'fù zá', kazakh: 'күрделі' },
+      { chinese: '改变', pinyin: 'gǎi biàn', kazakh: 'өзгерту' },
+      { chinese: '刚才', pinyin: 'gāng cái', kazakh: 'жаңа ғана' },
+      { chinese: '共同', pinyin: 'gòng tóng', kazakh: 'ортақ' },
+      { chinese: '互相', pinyin: 'hù xiāng', kazakh: 'өзара' },
+      { chinese: '往往', pinyin: 'wǎng wǎng', kazakh: 'жиі, әдетте' },
+      { chinese: '尤其', pinyin: 'yóu qí', kazakh: 'әсіресе' }
     ],
     sentences: [
-      { chinese: '请按照说明书进行操作。', pinyin: 'Qǐng ànzhào shuōmíngshū jìnxíng cāozuò.', kazakh: 'Нұсқаулыққа сәйкес әрекет етіңіз.', usageNoteKazakh: 'Нұсқау беру.' },
-      { chinese: '我保证这件事情不会再发生。', pinyin: 'Wǒ bǎozhèng zhè jiàn shìqing bú huì zài fāshēng.', kazakh: 'Бұл жағдай қайталанбайтынына кепілдік беремін.', usageNoteKazakh: 'Уәде беру.' },
-      { chinese: '不管多困难，我们都要坚持下去。', pinyin: 'Bùguǎn duō kùnnán, wǒmen dōu yào jiānchí xiàqù.', kazakh: 'Қанша қиын болса да, біз берілмеуіміз керек.', usageNoteKazakh: 'Ерік-жігер.' },
-      { chinese: '这道题太复杂了，我做不出来。', pinyin: 'Zhè dào tí tài fùzá le, wǒ zuò bù chūlái.', kazakh: 'Бұл есеп тым күрделі, мен шығара алмаймын.', usageNoteKazakh: 'Қиындықты сипаттау.' },
-      { chinese: '对于这个问题，每个人都有不同的看法。', pinyin: 'Duìyú zhège wèntí, měi gè rén dōu yǒu bùtóng de kànfǎ.', kazakh: 'Бұл мәселеге қатысты әркімнің өз пікірі бар.', usageNoteKazakh: 'Пікір білдіру.' },
-      { chinese: '我们应该互相帮助。', pinyin: 'Wǒmen yīnggāi hùxiāng bāngzhù.', kazakh: 'Біз өзара көмектесуіміз керек.', usageNoteKazakh: 'Кеңес.' },
-      { chinese: '他喜欢运动，尤其是打篮球。', pinyin: 'Tā xǐhuan yùndòng, yóuqí shì dǎ lánqiú.', kazakh: 'Ол спортты жақсы көреді, әсіресе баскетбол ойнауды.', usageNoteKazakh: 'Ерекшелеп көрсету.' },
-      { chinese: '这两个词的意思差不多。', pinyin: 'Zhè liǎng gè cí de yìsi chàbuduō.', kazakh: 'Бұл екі сөздің мағынасы шамалас.', usageNoteKazakh: 'Салыстыру.' },
-      { chinese: '当时我真的不知道该怎么办。', pinyin: 'Dāngshí wǒ zhēnde bù zhīdào gāi zěnme bàn.', kazakh: 'Сол кезде мен не істерімді шынымен білмедім.', usageNoteKazakh: 'Өткенді еске алу.' },
-      { chinese: '你到底去不去？', pinyin: 'Nǐ dàodǐ qù bú qù?', kazakh: 'Сен түбінде барасың ба, жоқ па?', usageNoteKazakh: 'Шұғыл сұрақ.' }
+      { chinese: '请按照说明书进行操作。', pinyin: 'qǐng àn zhào shuō míng shū jìn xíng cāo zuò.', kazakh: 'Нұсқаулыққа сәйкес әрекет етіңіз.', usageNoteKazakh: 'Нұсқау беру.' },
+      { chinese: '我保证这件事情不会再发生。', pinyin: 'wǒ bǎo zhèng zhè jiàn shì qing bú huì zài fā shēng.', kazakh: 'Бұл жағдай қайталанбайтынына кепілдік беремін.', usageNoteKazakh: 'Уәде беру.' },
+      { chinese: '不管多困难，我们都要坚持下去。', pinyin: 'bù guǎn duō kùn nán, wǒ men dōu yào jiān chí xià qù.', kazakh: 'Қанша қиын болса да, біз берілмеуіміз керек.', usageNoteKazakh: 'Ерік-жігер.' },
+      { chinese: '这道题太复杂了，我做不出来。', pinyin: 'zhè dào tí tài fù zá le, wǒ zuò bù chū lái.', kazakh: 'Бұл есеп тым күрделі, мен шығара алмаймын.', usageNoteKazakh: 'Қиындықты сипаттау.' },
+      { chinese: '对于这个问题，每个人都有不同的看法。', pinyin: 'duì yú zhè ge wèn tí, měi gè rén dōu yǒu bù tóng de kàn fǎ.', kazakh: 'Бұл мәселеге қатысты әркімнің өз пікірі бар.', usageNoteKazakh: 'Пікір білдіру.' },
+      { chinese: '我们应该互相帮助。', pinyin: 'wǒ men yīng gāi hù xiāng bāng zhù.', kazakh: 'Біз өзара көмектесуіміз керек.', usageNoteKazakh: 'Кеңес.' },
+      { chinese: '他喜欢运动，尤其是打篮球。', pinyin: 'tā xǐ huan yùn dòng, yóu qí shì dǎ lán qiú.', kazakh: 'Ол спортты жақсы көреді, әсіресе баскетбол ойнауды.', usageNoteKazakh: 'Ерекшелеп көрсету.' },
+      { chinese: '这两个词的意思差不多。', pinyin: 'zhè liǎng gè cí de yì si chà bu duō.', kazakh: 'Бұл екі сөздің мағынасы шамалас.', usageNoteKazakh: 'Салыстыру.' },
+      { chinese: '当时我真的不知道该怎么办。', pinyin: 'dāng shí wǒ zhēn de bù zhī dào gāi zěn me bàn.', kazakh: 'Сол кезде мен не істерімді шынымен білмедім.', usageNoteKazakh: 'Өткенді еске алу.' },
+      { chinese: '你到底去不去？', pinyin: 'nǐ dào dǐ qù bú qù?', kazakh: 'Сен түбінде барасың ба, жоқ па?', usageNoteKazakh: 'Шұғыл сұрақ.' }
     ],
     grammarPoints: [
       {
         title: '不管... 都/也... (bùguǎn... dōu/yě...)',
         explanationKazakh: '«... қарамастан, бәрібір...» мағынасында қолданылады. Шарттың нәтижеге әсер етпейтінін көрсетеді.',
         examples: [
-          { chinese: '不管明天下不下雨，我都要去。', pinyin: 'Bùguǎn míngtiān xià bú xià yǔ, wǒ dōu yào qù.', kazakh: 'Ертең жаңбыр жауса да, жаумаса да, мен барамын.' }
+          { chinese: '不管明天下不下雨，我都要去。', pinyin: 'bù guǎn míng tiān xià bú xià yǔ, wǒ dōu yào qù.', kazakh: 'Ертең жаңбыр жауса да, жаумаса да, мен барамын.' }
         ]
       },
       {
         title: '只要... 就... (zhǐyào... jiù...)',
         explanationKazakh: '«Тек ... болса болды, ... болады». Жеткілікті шартты білдіреді.',
         examples: [
-          { chinese: '只要你努力，就会成功。', pinyin: 'Zhǐyào nǐ nǔlì, jiù huì chénggōng.', kazakh: 'Тек қажырлы еңбек етсең болды, жетістікке жетесің.' }
+          { chinese: '只要你努力，就会成功。', pinyin: 'zhǐ yào nǐ nǔ lì, jiù huì chéng gōng.', kazakh: 'Тек қажырлы еңбек етсең болды, жетістікке жетесің.' }
         ]
       },
       {
         title: '即使... 也... (jíshǐ... yě...)',
         explanationKazakh: '«Тіпті ... болса да, ...». Жол беру (уступка) мағынасын білдіреді.',
         examples: [
-          { chinese: '即使很累，我也要写完作业。', pinyin: 'Jíshǐ hěn lèi, wǒ yě yào xiě wán zuòyè.', kazakh: 'Тіпті қатты шаршап тұрсам да, мен тапсырманы орындап бітіруім керек.' }
+          { chinese: '即使很累，我也要写完作业。', pinyin: 'jí shǐ hěn lèi, wǒ yě yào xiě wán zuò yè.', kazakh: 'Тіпті қатты шаршап тұрсам да, мен тапсырманы орындап бітіруім керек.' }
         ]
       },
       {
         title: '不仅... 而且... (bùjǐn... érqiě...)',
         explanationKazakh: '«Тек қана емес, сонымен қатар». Неғұрлым ресми түрдегі 不但...而且.',
         examples: [
-          { chinese: '他不仅会说英语，而且会说法语。', pinyin: 'Tā bùjǐn huì shuō Yīngyǔ, érqiě huì shuō Fǎyǔ.', kazakh: 'Ол тек ағылшынша ғана емес, французша да сөйлей алады.' }
+          { chinese: '他不仅会说英语，而且会说法语。', pinyin: 'tā bù jǐn huì shuō yīng yǔ, ér qiě huì shuō fǎ yǔ.', kazakh: 'Ол тек ағылшынша ғана емес, французша да сөйлей алады.' }
         ]
       },
       {
@@ -506,42 +506,42 @@ export const hskLevels: HskLevel[] = [
     descriptionKazakh: 'Күрделі мәтіндерді оқу және кәсіби тақырыптарда сөйлесу. 2500 сөз білу қажет. Бұл деңгей қытай тіліндегі фильмдер мен жаңалықтарды түсінуге мүмкіндік береді.',
     learningGoalKazakh: 'Абстрактілі тақырыптарда толыққанды сөйлесу, эссе жазу және ресми хат-хабар алмасу.',
     vocabulary: [
-      { chinese: '必然', pinyin: 'bìrán', kazakh: 'сөзсіз, міндетті түрде' },
-      { chinese: '承担', pinyin: 'chéngdān', kazakh: 'өз мойнына алу (жауапкершілікті)' },
-      { chinese: '导致', pinyin: 'dǎozhì', kazakh: 'алып келу (жаман салдарға)' },
+      { chinese: '必然', pinyin: 'bì rán', kazakh: 'сөзсіз, міндетті түрде' },
+      { chinese: '承担', pinyin: 'chéng dān', kazakh: 'өз мойнына алу (жауапкершілікті)' },
+      { chinese: '导致', pinyin: 'dǎo zhì', kazakh: 'алып келу (жаман салдарға)' },
       { chinese: '反而', pinyin: 'fǎn\'ér', kazakh: 'керісінше' },
-      { chinese: '广泛', pinyin: 'guǎngfàn', kazakh: 'кең ауқымды' },
-      { chinese: '忽视', pinyin: 'hūshì', kazakh: 'елемеу, назар аудармау' },
-      { chinese: '激烈', pinyin: 'jīliè', kazakh: 'қатаң, шиеленіскен' },
-      { chinese: '面临', pinyin: 'miànlín', kazakh: 'бетпе-бет келу' },
-      { chinese: '哪怕', pinyin: 'nǎpà', kazakh: 'тіпті' },
+      { chinese: '广泛', pinyin: 'guǎng fàn', kazakh: 'кең ауқымды' },
+      { chinese: '忽视', pinyin: 'hū shì', kazakh: 'елемеу, назар аудармау' },
+      { chinese: '激烈', pinyin: 'jī liè', kazakh: 'қатаң, шиеленіскен' },
+      { chinese: '面临', pinyin: 'miàn lín', kazakh: 'бетпе-бет келу' },
+      { chinese: '哪怕', pinyin: 'nǎ pà', kazakh: 'тіпті' },
       { chinese: '偶尔', pinyin: 'ǒu\'ěr', kazakh: 'кейде, оқтын-оқтын' },
-      { chinese: '迫切', pinyin: 'pòqiè', kazakh: 'шұғыл, кезек күттірмейтін' },
-      { chinese: '启发', pinyin: 'qǐfā', kazakh: 'шабыт беру, түрткі болу' },
-      { chinese: '依然', pinyin: 'yīrán', kazakh: 'бұрынғысынша, әлі де' },
-      { chinese: '逐渐', pinyin: 'zhújiàn', kazakh: 'біртіндеп' },
-      { chinese: '毕竟', pinyin: 'bìjìng', kazakh: 'дегенмен, ақыр аяғында' }
+      { chinese: '迫切', pinyin: 'pò qiè', kazakh: 'шұғыл, кезек күттірмейтін' },
+      { chinese: '启发', pinyin: 'qǐ fā', kazakh: 'шабыт беру, түрткі болу' },
+      { chinese: '依然', pinyin: 'yī rán', kazakh: 'бұрынғысынша, әлі де' },
+      { chinese: '逐渐', pinyin: 'zhú jiàn', kazakh: 'біртіндеп' },
+      { chinese: '毕竟', pinyin: 'bì jìng', kazakh: 'дегенмен, ақыр аяғында' }
     ],
     sentences: [
-      { chinese: '这件事情必然会引起广泛的关注。', pinyin: 'Zhè jiàn shìqing bìrán huì yǐnqǐ guǎngfàn de guānzhù.', kazakh: 'Бұл оқиға сөзсіз кең көлемде назар аудартады.', usageNoteKazakh: 'Болжам жасау.' },
-      { chinese: '作为领导，你应该承担起这个责任。', pinyin: 'Zuòwéi lǐngdǎo, nǐ yīnggāi chéngdān qǐ zhège zérèn.', kazakh: 'Басшы ретінде бұл жауапкершілікті өз мойныңызға алуыңыз керек.', usageNoteKazakh: 'Жауапкершілік туралы.' },
-      { chinese: '不良的饮食习惯导致了他的健康问题。', pinyin: 'Bùliáng de yǐnshí xíguàn dǎozhì le tā de jiànkāng wèntí.', kazakh: 'Нашар тамақтану әдеті оның денсаулығына зиян тигізді.', usageNoteKazakh: 'Салдарды көрсету.' },
-      { chinese: '哪怕只有一丝希望，我们也不能放弃。', pinyin: 'Nǎpà zhǐyǒu yì sī xīwàng, wǒmen yě bù néng fàngqì.', kazakh: 'Тіпті бір тамшы үміт болса да, біз берілмеуіміз керек.', usageNoteKazakh: 'Табандылық.' },
-      { chinese: '随着时间的推移，他逐渐习惯了这里的生活。', pinyin: 'Suízhe shíjiān de tuīyí, tā zhújiàn xíguàn le zhèlǐ de shēnghuó.', kazakh: 'Уақыт өте келе ол бұл жердің өміріне біртіндеп үйренді.', usageNoteKazakh: 'Процессті сипаттау.' }
+      { chinese: '这件事情必然会引起广泛的关注。', pinyin: 'zhè jiàn shì qing bì rán huì yǐn qǐ guǎng fàn de guān zhù.', kazakh: 'Бұл оқиға сөзсіз кең көлемде назар аудартады.', usageNoteKazakh: 'Болжам жасау.' },
+      { chinese: '作为领导，你应该承担起这个责任。', pinyin: 'zuò wéi lǐng dǎo, nǐ yīng gāi chéng dān qǐ zhè ge zé rèn.', kazakh: 'Басшы ретінде бұл жауапкершілікті өз мойныңызға алуыңыз керек.', usageNoteKazakh: 'Жауапкершілік туралы.' },
+      { chinese: '不良的饮食习惯导致了他的健康问题。', pinyin: 'bù liáng de yǐn shí xí guàn dǎo zhì le tā de jiàn kāng wèn tí.', kazakh: 'Нашар тамақтану әдеті оның денсаулығына зиян тигізді.', usageNoteKazakh: 'Салдарды көрсету.' },
+      { chinese: '哪怕只有一丝希望，我们也不能放弃。', pinyin: 'nǎ pà zhǐ yǒu yì sī xī wàng, wǒ men yě bù néng fàng qì.', kazakh: 'Тіпті бір тамшы үміт болса да, біз берілмеуіміз керек.', usageNoteKazakh: 'Табандылық.' },
+      { chinese: '随着时间的推移，他逐渐习惯了这里的生活。', pinyin: 'suí zhe shí jiān de tuī yí, tā zhú jiàn xí guàn le zhè lǐ de shēng huó.', kazakh: 'Уақыт өте келе ол бұл жердің өміріне біртіндеп үйренді.', usageNoteKazakh: 'Процессті сипаттау.' }
     ],
     grammarPoints: [
       {
         title: '宁可... 也不... (nìngkě... yě bù...)',
         explanationKazakh: '«Одан да ... істеймін, бірақ ... істемеймін». Екі жаман таңдаудың бірін қалау.',
         examples: [
-          { chinese: '我宁可走路去，也不想坐这么挤的公交车。', pinyin: 'Wǒ nìngkě zǒulù qù, yě bù xiǎng zuò zhème jǐ de gōngjiāochē.', kazakh: 'Мұндай тығыз автобусқа мінгенше, одан да жаяу барамын.' }
+          { chinese: '我宁可走路去，也不想坐这么挤的公交车。', pinyin: 'wǒ nìng kě zǒu lù qù, yě bù xiǎng zuò zhè me jǐ de gōng jiāo chē.', kazakh: 'Мұндай тығыз автобусқа мінгенше, одан да жаяу барамын.' }
         ]
       },
       {
         title: '以... 为... (yǐ... wéi...)',
         explanationKazakh: 'А-ны В ретінде қарастыру немесе пайдалану.',
         examples: [
-          { chinese: '学校以教育学生为主要任务。', pinyin: 'Xuéxiào yǐ jiàoyù xuésheng wéi zhǔyào rènwu.', kazakh: 'Мектеп студенттерге білім беруді негізгі міндет ретінде қарастырады.' }
+          { chinese: '学校以教育学生为主要任务。', pinyin: 'xué xiào yǐ jiào yù xué sheng wéi zhǔ yào rèn wu.', kazakh: 'Мектеп студенттерге білім беруді негізгі міндет ретінде қарастырады.' }
         ]
       }
     ],
@@ -575,8 +575,8 @@ export const hskLevels: HskLevel[] = [
       { chinese: '一丝不苟', pinyin: 'yì sī bù gǒu', kazakh: 'өте мұқият, ұқыпты' }
     ],
     sentences: [
-      { chinese: '这种根深蒂固的观念很难在短时间内改变。', pinyin: 'Zhè zhǒng gēn shēn dì gù de guānniàn hěn nán zài duǎn shíjiān nèi gǎibiàn.', kazakh: 'Мұндай тамыры тереңге жайылған түсінікті қысқа уақытта өзгерту өте қиын.', usageNoteKazakh: 'Идиомалық қолданыс.' },
-      { chinese: '他做事向来一丝不苟，大家都很信任他。', pinyin: 'Tā zuòshì xiànglái yì sī bù gǒu, dàjiā dōu hěn xìnrèn tā.', kazakh: 'Ол жұмысты үнемі өте мұқият істейді, оған бәрі сенеді.', usageNoteKazakh: 'Мінездеме беру.' }
+      { chinese: '这种根深蒂固的观念很难在短时间内改变。', pinyin: 'zhè zhǒng gēn shēn dì gù de guān niàn hěn nán zài duǎn shí jiān nèi gǎi biàn.', kazakh: 'Мұндай тамыры тереңге жайылған түсінікті қысқа уақытта өзгерту өте қиын.', usageNoteKazakh: 'Идиомалық қолданыс.' },
+      { chinese: '他做事向来一丝不苟，大家都很信任他。', pinyin: 'tā zuò shì xiàng lái yì sī bù gǒu, dà jiā dōu hěn xìn rèn tā.', kazakh: 'Ол жұмысты үнемі өте мұқият істейді, оған бәрі сенеді.', usageNoteKazakh: 'Мінездеме беру.' }
     ],
     grammarPoints: [
       {
@@ -604,18 +604,18 @@ export const hskLevels: HskLevel[] = [
     descriptionKazakh: 'Жаңа HSK жүйесіндегі академиялық және кәсіби деңгейдің бастамасы. Тереңдетілген мәдени, тарихи және ғылыми тақырыптар.',
     learningGoalKazakh: 'Қытай тіліндегі күрделі зерттеулерді түсіну, жоғары деңгейлі пікірталастарға қатысу.',
     vocabulary: [
-      { chinese: '阐述', pinyin: 'chǎnshù', kazakh: 'баяндау, түсіндіріп айту' },
-      { chinese: '借鉴', pinyin: 'jièjiàn', kazakh: 'тәжірибе алу, сабақ алу' }
+      { chinese: '阐述', pinyin: 'chǎn shù', kazakh: 'баяндау, түсіндіріп айту' },
+      { chinese: '借鉴', pinyin: 'jiè jiàn', kazakh: 'тәжірибе алу, сабақ алу' }
     ],
     sentences: [
-      { chinese: '本文将深入阐述该理论的核心观点。', pinyin: 'Běnwén jiāng shēnrù chǎnshù gāi lǐlùn de héxīn guāndiǎn.', kazakh: 'Бұл мақала аталмыш теорияның негізгі көзқарастарын терең түсіндіреді.', usageNoteKazakh: 'Академиялық.' }
+      { chinese: '本文将深入阐述该理论的核心观点。', pinyin: 'běn wén jiāng shēn rù chǎn shù gāi lǐ lùn de hé xīn guān diǎn.', kazakh: 'Бұл мақала аталмыш теорияның негізгі көзқарастарын терең түсіндіреді.', usageNoteKazakh: 'Академиялық.' }
     ],
     grammarPoints: [
       {
         title: 'Академиялық стиль',
         explanationKazakh: 'Жазбаша ресми тілде (书面语) қолданылатын арнайы құрылымдар мен грамматика.',
         examples: [
-          { chinese: '鉴于此', pinyin: 'jiànyú cǐ', kazakh: 'осыған байланысты / осыны ескере отырып' }
+          { chinese: '鉴于此', pinyin: 'jiàn yú cǐ', kazakh: 'осыған байланысты / осыны ескере отырып' }
         ]
       }
     ],
@@ -637,10 +637,10 @@ export const hskLevels: HskLevel[] = [
     learningGoalKazakh: 'Қытай мәдениеті, тарихы мен саясатына қатысты терең абстрактілі ұғымдарды толық меңгеру.',
     vocabulary: [
       { chinese: '博大精深', pinyin: 'bó dà jīng shēn', kazakh: 'кең әрі терең (мәдениет, білім туралы)' },
-      { chinese: '渊源', pinyin: 'yuānyuán', kazakh: 'қайнар көз, шығу тегі' }
+      { chinese: '渊源', pinyin: 'yuān yuán', kazakh: 'қайнар көз, шығу тегі' }
     ],
     sentences: [
-      { chinese: '中华文化博大精深，源远流长。', pinyin: 'Zhōnghuá wénhuà bó dà jīng shēn, yuán yuǎn liú cháng.', kazakh: 'Қытай мәдениеті өте бай әрі терең, тарихы тым әріден басталады.', usageNoteKazakh: 'Мәдениетті сипаттау.' }
+      { chinese: '中华文化博大精深，源远流长。', pinyin: 'zhōng huá wén huà bó dà jīng shēn, yuán yuǎn liú cháng.', kazakh: 'Қытай мәдениеті өте бай әрі терең, тарихы тым әріден басталады.', usageNoteKazakh: 'Мәдениетті сипаттау.' }
     ],
     grammarPoints: [
       {

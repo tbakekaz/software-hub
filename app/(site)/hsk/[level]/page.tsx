@@ -25,6 +25,12 @@ export async function generateMetadata({ params }: PageProps) {
 
 export default async function HskLevelPage({ params }: PageProps) {
   const resolvedParams = await params;
+
+  const levelNum = parseInt(resolvedParams.level, 10);
+  if (isNaN(levelNum) || levelNum < 1 || levelNum > 8) {
+    notFound();
+  }
+
   const levelData = hskLevels.find((l) => l.slug === resolvedParams.level);
 
   if (!levelData) {
@@ -65,7 +71,7 @@ export default async function HskLevelPage({ params }: PageProps) {
         {/* Vocabulary Section */}
         <div className="mb-16">
           <h2 className="text-2xl font-bold mb-6 flex items-center gap-2 border-b pb-2">
-            <span className="text-primary">01.</span> Жаңа сөздер
+            <span className="text-primary">01.</span> Деңгей сөздігі
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {levelData.vocabulary.map((vocab, index) => (
@@ -77,7 +83,7 @@ export default async function HskLevelPage({ params }: PageProps) {
                       <span className="text-xs bg-accent px-2 py-0.5 rounded text-foreground/60">{vocab.partOfSpeech}</span>
                     )}
                   </div>
-                  <span className="text-primary font-medium">{vocab.pinyin}</span>
+                  <span className="text-primary font-medium text-sm">Дыбысталуы (Pinyin): {vocab.pinyin}</span>
                   <span className="text-foreground/90">{vocab.kazakh}</span>
                   {vocab.exampleChinese && (
                     <div className="mt-2 text-sm text-foreground/60 bg-background-light dark:bg-background-dark p-2 rounded">
@@ -95,7 +101,7 @@ export default async function HskLevelPage({ params }: PageProps) {
         {/* Sentences Section */}
         <div className="mb-16">
           <h2 className="text-2xl font-bold mb-6 flex items-center gap-2 border-b pb-2">
-            <span className="text-primary">02.</span> Негізгі сөйлемдер
+            <span className="text-primary">02.</span> Мысал сөйлемдер (Context)
           </h2>
           <div className="space-y-4">
             {levelData.sentences.map((sentence, index) => (
@@ -187,6 +193,10 @@ export default async function HskLevelPage({ params }: PageProps) {
           <div className="text-sm text-foreground/60">
             Немесе <Link href="/qytai-tili-hub/phrases" className="text-primary hover:underline">50 негізгі сөйлемді</Link> қайталауды жалғастырыңыз.
           </div>
+        </div>
+
+        <div className="mt-16 text-center text-sm text-foreground/40 border-t pt-8 pb-4">
+          * Бұл контент оқу мақсатында HSK стандарттарына негізделіп жасалған. Ресми Hanban/CLEC басылымы емес.
         </div>
 
       </div>
