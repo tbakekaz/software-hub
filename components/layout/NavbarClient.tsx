@@ -74,6 +74,12 @@ export function NavbarClient({
         'px-3 h-8 inline-flex items-center gap-1 rounded-full text-sm border transition-colors bg-gradient-to-r from-amber-500/10 to-orange-500/10 hover:from-amber-500/20 hover:to-orange-500/20 border-amber-500/30 text-amber-600 dark:text-amber-400 font-medium',
     },
     {
+      href: '/hsk',
+      label: 'HSK',
+      className:
+        'px-3 h-8 inline-flex items-center gap-1 rounded-full text-sm border transition-colors bg-gradient-to-r from-red-500/10 to-rose-500/10 hover:from-red-500/20 hover:to-rose-500/20 border-red-500/30 text-red-600 dark:text-red-400 font-medium',
+    },
+    {
       href: '/ai',
       label: navDict.ai || 'AI 导航',
       className:
