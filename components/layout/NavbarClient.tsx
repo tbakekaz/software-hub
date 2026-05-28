@@ -65,8 +65,6 @@ export function NavbarClient({
   const navDict = dict?.nav || {};
   
   const navLinks = [
-    { href: '/software', label: navDict.software || '软件' },
-    { href: '/tutorials', label: navDict.tutorials || '教程' },
     {
       href: '/typing',
       label: navDict.typing || '打字练习',
@@ -74,13 +72,11 @@ export function NavbarClient({
         'px-3 h-8 inline-flex items-center gap-1 rounded-full text-sm border transition-colors bg-gradient-to-r from-amber-500/10 to-orange-500/10 hover:from-amber-500/20 hover:to-orange-500/20 border-amber-500/30 text-amber-600 dark:text-amber-400 font-medium',
     },
     {
-      href: '/ai',
-      label: navDict.ai || 'AI 导航',
+      href: '/hsk',
+      label: 'HSK',
       className:
-        'px-3 h-8 inline-flex items-center gap-1 rounded-full text-sm border transition-colors bg-gradient-to-r from-sky-500/10 to-fuchsia-500/10 hover:from-sky-500/20 hover:to-fuchsia-500/20 border-border text-foreground/80'
-    },
-    { href: '/ai/discover', label: navDict.discover || '发现' },
-    { href: '/about', label: navDict.about || '关于' }
+        'px-3 h-8 inline-flex items-center gap-1 rounded-full text-sm border transition-colors bg-gradient-to-r from-red-500/10 to-rose-500/10 hover:from-red-500/20 hover:to-rose-500/20 border-red-500/30 text-red-600 dark:text-red-400 font-medium',
+    }
   ];
 
   return (

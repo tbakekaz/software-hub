@@ -4,7 +4,6 @@ import { useRouter, usePathname } from 'next/navigation';
 import { useEffect } from 'react';
 
 const links = [
-  { href: '/zh', label: '中文', lang: 'zh' },
   { href: '/kk', label: 'Қазақша', lang: 'kk' },
   { href: '/ru', label: 'Русский', lang: 'ru' },
   { href: '/en', label: 'English', lang: 'en' },

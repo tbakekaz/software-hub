@@ -1,7 +1,6 @@
+export const runtime = 'edge';
 import { Hero } from '@/components/Hero';
 import { ExchangeRates } from '@/components/ExchangeRates';
-import { ToolsSection } from '@/components/ToolsSection';
-import { UpdatesSection } from '@/components/UpdatesSection';
 import { getDictionary } from '@/lib/i18n/server';
 
 export const dynamic = 'force-dynamic';
@@ -47,8 +46,6 @@ export default async function HomePage() {
               <ExchangeRates />
             </div>
           </div>
-          <ToolsSection />
-          <UpdatesSection />
         </main>
       </div>
     </div>

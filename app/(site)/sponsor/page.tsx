@@ -1,5 +1,5 @@
 // 静态页面，移除 edge runtime 以启用静态生成
-// export const runtime = 'edge';
+export const runtime = 'edge';
 
 export default function SponsorPage() {
   return (
